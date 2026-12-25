@@ -20,7 +20,7 @@ Requires Python 3.10 or newer.
 
 1. Clone the repository
    ```bash
-   git clone https://github.com/YOUR_USERNAME/student-management-system.git
+   git clone https://github.com/cheats-bot/student-management-system.git
    cd student-management-system
    ```
 2. Create and activate a virtual environment
